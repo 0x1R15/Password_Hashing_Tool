@@ -1,0 +1,93 @@
+[
+    {
+        "id": 1,
+        "label": "admin_user",
+        "algorithm": "bcrypt",
+        "hash": "$2b$12$gJ8uqjcOnPPxsKCKdlzUPO2w/7HN2u5RCNNM5nrXBpr64.zp6QdmW",
+        "salt": null,
+        "parameters": {
+            "rounds": 12
+        },
+        "created_at": "2026-05-30T07:37:58.775547Z"
+    },
+    {
+        "id": 2,
+        "label": "argon_user",
+        "algorithm": "argon2",
+        "hash": "$argon2id$v=19$m=65536,t=3,p=4$zwSxn7CiYfzVwASML6m7Xw$8zL1X793v6veHzuhlxysOEpMgKT1ymO6PfrKJhwcK4k",
+        "salt": null,
+        "parameters": {
+            "time_cost": 3,
+            "memory_cost": 65536,
+            "parallelism": 4
+        },
+        "created_at": "2026-05-30T07:38:04.903016Z"
+    },
+    {
+        "id": 3,
+        "label": "pbkdf2_user",
+        "algorithm": "pbkdf2",
+        "hash": "44d0515f423bde144d545d41b6370d102245d8b72cd2c86a54ed17b981299521",
+        "salt": "7d98439b4e2537630ede60b15e01373f",
+        "parameters": {
+            "iterations": 600000,
+            "hash_func": "sha256"
+        },
+        "created_at": "2026-05-30T07:38:11.688597Z"
+    },
+    {
+        "id": 4,
+        "label": "weak_user",
+        "algorithm": "sha256",
+        "hash": "89e01536ac207279409d4de1e5253e01f4a1769e696db0d6062ca9b8f56767c8",
+        "salt": null,
+        "parameters": {
+            "unsalted": true
+        },
+        "created_at": "2026-05-30T07:38:22.154993Z"
+    },
+    {
+        "id": 5,
+        "label": "admin_user",
+        "algorithm": "bcrypt",
+        "hash": "$2b$12$LWvEHovBMla5C4gopt8BduUUFcZQteatViWVegNwOY83t2A4YTJQ2",
+        "salt": null,
+        "parameters": {
+            "rounds": 12
+        },
+        "created_at": "2026-05-30T07:41:08.647383Z"
+    },
+    {
+        "id": 6,
+        "label": "interactive_test",
+        "algorithm": "bcrypt",
+        "hash": "$2b$12$8swap98XvMuF0D6WeKlGFu6AT5fJFUTygvRshOTlA34.Rj9a0Ojte",
+        "salt": null,
+        "parameters": {
+            "rounds": 12
+        },
+        "created_at": "2026-05-30T07:42:45.942210Z"
+    },
+    {
+        "id": 7,
+        "label": "admin_user",
+        "algorithm": "bcrypt",
+        "hash": "$2b$12$Uw12fELs9p0PfEkUIw4NKesBqEgSO8HpBZJkg.NGosxM0XUKvjgA6",
+        "salt": null,
+        "parameters": {
+            "rounds": 12
+        },
+        "created_at": "2026-05-30T07:43:26.913420Z"
+    },
+    {
+        "id": 8,
+        "label": "admin_user",
+        "algorithm": "bcrypt",
+        "hash": "$2b$12$YwyLiAmVLNuZ1OH172EC5eL2oJHOSVShazLLRqDbsIxSqQuLvGQQO",
+        "salt": null,
+        "parameters": {
+            "rounds": 12
+        },
+        "created_at": "2026-05-30T07:44:38.747160Z"
+    }
+]
