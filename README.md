@@ -4,7 +4,7 @@ A lightweight, educational CLI tool designed to demonstrate secure password hash
 
 ---
 
-## 🔒 Security Concepts Explained
+## Security Concepts Explained
 
 ### 1. What is Hashing?
 Hashing is a one-way mathematical function that maps input data of any size to a fixed-size string of characters (the hash). Unlike encryption, hashing is **irreversible**. You cannot "decrypt" a hash to retrieve the original password; instead, verification is done by hashing the incoming password attempt and comparing the resulting hashes.
@@ -34,18 +34,18 @@ Modern graphics cards (GPUs) and custom chips (ASICs) have thousands of cores th
 
 ---
 
-## 🛠️ Supported Hashing Algorithms
+## Supported Hashing Algorithms
 
 | Algorithm | Hardness Type | Recommended for Prod? | Notes |
 |---|---|---|---|
 | **Argon2id** | Memory-hard | **Yes (Best)** | Modern industry standard. Highly resistant to hardware acceleration. |
 | **bcrypt** | CPU-hard | **Yes** | Blowfish-based, robust, time-tested, and widely deployed. |
 | **PBKDF2** | CPU-hard | *Legacy* | Good, but vulnerable to GPU acceleration. Used in older systems. |
-| **SHA-256** | None (Unsalted) | ❌ **No (Weak)** | Used only in this tool for educational comparison. Extremely weak. |
+| **SHA-256** | None (Unsalted) | **No (Weak)** | Used only in this tool for educational comparison. Extremely weak. |
 
 ---
 
-## 🚀 Installation & Setup
+## Installation & Setup
 
 1. **Prerequisites**: Python 3.x installed.
 2. **Install dependencies**:
@@ -55,7 +55,7 @@ Modern graphics cards (GPUs) and custom chips (ASICs) have thousands of cores th
 
 ---
 
-## 💻 CLI Usage
+## CLI Usage
 
 All database hashes are persisted to a local `hashes.json` file.
 
